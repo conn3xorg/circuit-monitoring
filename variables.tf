@@ -107,7 +107,7 @@ variable "prometheus_version" {
 
 variable "grafana_version" {
   type        = string
-  default     = "13.2.7"
+  default     = "13.2.8"
   description = "Tag of the grafana/grafana image."
 }
 
@@ -130,7 +130,7 @@ variable "prometheus_digest" {
 
 variable "grafana_digest" {
   type        = string
-  default     = "sha256:9fd7619deb8923fc422f2183c3f82fc8dc2f668fd2b54b087336f597cfd92b0d"
+  default     = "sha256:21cd774902828eb975f41b9364031b109bddd60f497f7372162eb7727aaccbc4"
   description = "Digest of the image for grafana_version. Change it with the version."
 
   validation {
